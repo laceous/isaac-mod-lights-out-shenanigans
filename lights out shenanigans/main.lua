@@ -39,7 +39,7 @@ if REPENTOGON then
     bottom = true,
     bottomRight = false,
   }
-  mod.squareSize = 50 -- 40, 50, 60
+  mod.squareSize = 50 -- 30, 40, 50, 60, 70, 80, 90
   mod.base = 2
   mod.boardHasEdges = true
   mod.autoClear = false
@@ -130,7 +130,7 @@ if REPENTOGON then
       end
     end)
     ImGui.SetHelpmarker('shenanigansCmbLightsOutSettingPattern', 'Changing this will reset your boards')
-    ImGui.AddCombobox('shenanigansTabLightsOutSettings', 'shenanigansCmbLightsOutSettingSize', 'Size', nil, { 40, 50, 60 }, 1, true)
+    ImGui.AddCombobox('shenanigansTabLightsOutSettings', 'shenanigansCmbLightsOutSettingSize', 'Size', nil, { 30, 40, 50, 60, 70, 80, 90 }, 2, true)
     ImGui.AddCallback('shenanigansCmbLightsOutSettingSize', ImGuiCallback.DeactivatedAfterEdit, function(_, s)
       mod.squareSize = tonumber(s)
       for _, v in ipairs({
