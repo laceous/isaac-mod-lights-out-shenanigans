@@ -58,6 +58,7 @@ if REPENTOGON then
     ImGui.AddElement('shenanigansMenu', 'shenanigansMenuItemLightsOut', ImGuiElement.MenuItem, '\u{f0eb} Lights Out Shenanigans')
     ImGui.CreateWindow('shenanigansWindowLightsOut', 'Lights Out Shenanigans')
     ImGui.LinkWindowToElement('shenanigansWindowLightsOut', 'shenanigansMenuItemLightsOut')
+    ImGui.SetWindowFlags('shenanigansWindowLightsOut', ImGuiWindowFlags.HorizontalScrollbar)
     
     ImGui.AddTabBar('shenanigansWindowLightsOut', 'shenanigansTabBarLightsOut')
     ImGui.AddTab('shenanigansTabBarLightsOut', 'shenanigansTabLightsOut2x2', '2x2')
